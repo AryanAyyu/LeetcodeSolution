@@ -1,0 +1,13 @@
+class Solution {
+    public int returnToBoundaryCount(int[] nums) {
+        int count =0;
+        int ant =0;
+        for(int num : nums){
+            ant+=num;
+            if(ant==0){
+                count++;
+            }
+        }
+        return count;
+    }
+}
